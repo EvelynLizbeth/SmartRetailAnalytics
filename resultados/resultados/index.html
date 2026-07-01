@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Smart Retail Analytics — TPC-DS 10GB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">▣</div>
+      <div>
+        <h1>SMART RETAIL ANALYTICS</h1>
+        <p class="subtitle">TPC-DS · Apache Hive &amp; Spark sobre Amazon EMR</p>
+      </div>
+    </div>
+    <div class="status-pill"><span class="dot"></span>dataset real · escala 10GB</div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="hive">01 · HIVE</button>
+    <button class="tab" data-tab="spark">02 · SPARK</button>
+    <button class="tab" data-tab="agentic">03 · ANÁLISIS AGÉNTICO</button>
+    <button class="tab" data-tab="comparacion">04 · HIVE vs SPARK</button>
+  </nav>
+
+  <main>
+    <!-- HIVE -->
+    <section id="hive" class="panel active">
+      <div class="kpi-strip" id="kpi-strip-hive"></div>
+      <div class="cards-grid" id="hive-grid"></div>
+    </section>
+
+    <!-- SPARK -->
+    <section id="spark" class="panel">
+      <div class="kpi-strip" id="kpi-strip-spark"></div>
+      <div class="cards-grid" id="spark-grid"></div>
+    </section>
+
+    <!-- AGÉNTICO -->
+    <section id="agentic" class="panel">
+      <div class="agentic-wrap">
+        <div class="agentic-header">
+          <span class="agentic-badge">ANÁLISIS AGÉNTICO</span>
+          <h2>Consultas en Lenguaje Natural</h2>
+          <p>El agente interpreta tu pregunta, genera SQL automáticamente y ejecuta la consulta sobre el Data Warehouse TPC-DS.</p>
+        </div>
+        
+        <!-- Contenido -->
+        <div class="agentic-content">
+
+          <div class="agentic-image">
+            <img src="images/bot3.png" alt="Agente IA">
+          </div>
+
+
+          <div class="agentic-chat">
+            <!-- INPUT DEL USUARIO -->
+            <div class="agentic-input">
+              <input id="queryInput" placeholder="Ej: ¿Cuáles son los artículos más vendidos?" />
+              <button onclick="runAgent()">Preguntar</button>
+            </div>
+
+            <!-- RESULTADO -->
+            <div class="query-card">
+              <div class="query-label">RESULTADO</div>
+              <div class="query-result chat-result" id="output">Escribe una consulta para comenzar...</div>
+            </div>
+
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARACIÓN -->
+    <section id="comparacion" class="panel">
+      <div class="kpi-strip" id="kpi-strip-comparacion"></div>
+      <div id="comparacion-content"></div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <span>BIGDATA 2026A · UNSA · Data Engineering para Retail</span>
+    <span>Dataset TPC-DS · Escala 10GB · Amazon EMR emr-7.13.0</span>
+  </footer>
+</div>
+<script src="chart.umd.js"></script>
+<script src="chartjs-plugin-datalabels.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+motor=HIVE
+resultado=37.8685008475133217593601
+error=
+returncode=0
+cmd=plink -ssh -batch -i C:\Users\Evelyn\Downloads\angela-aux\angela-aux.ppk hadoop@ec2-100-58-102-136.compute-1.amazonaws.com hive -S -e "SELECT AVG(ss_sales_price) AS precio_promedio_venta FROM tpcds.store_sales"
